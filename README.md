@@ -30,3 +30,5 @@ EXPOYAY is a web-based ticket management platform designed to help organizations
 
 This project showcases my front-end development skills, focusing on responsive web design and user experience using HTML, CSS, and Bootstrap.
 
+you can check this project on vercel ... https://expoyay.vercel.app/
+
